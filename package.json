@@ -1,0 +1,12 @@
+{
+  "name": "tsb-global-chat",
+  "version": "1.0.0",
+  "description": "axis.lol TSB Global Chat Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
